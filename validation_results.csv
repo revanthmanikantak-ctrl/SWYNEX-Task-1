@@ -1,0 +1,4 @@
+"test_id","test_case","expected","observed","pass_fail","evidence"
+"T01","Normal input: reset=0, enable=1, input_a=1, input_b=1","Y=1","Y=1","PASS","validation_test_results.png - screenshot showing T01 output Y=1"
+"T02","Missing or empty input: input_a is blank","INVALID - Missing input","INVALID - Missing input","PASS","validation_test_results.png - screenshot showing T02 missing-input rejection"
+"T03","Constraint violation: input_a=2 (only 0 or 1 allowed)","INVALID - Inputs must be 0 or 1","INVALID - Inputs must be 0 or 1","PASS","validation_test_results.png - screenshot showing T03 invalid-input rejection"
